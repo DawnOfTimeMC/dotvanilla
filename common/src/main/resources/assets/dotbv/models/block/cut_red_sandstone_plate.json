@@ -2,7 +2,7 @@
 	"parent": "dotbv:block/plate",
 	"textures": {
 		"side": "minecraft:block/cut_red_sandstone",
-		"top": "minecraft:block/cut_red_sandstone",
+		"top": "minecraft:block/red_sandstone_top",
 		"frieze": "minecraft:block/cut_red_sandstone"
 	}
 }

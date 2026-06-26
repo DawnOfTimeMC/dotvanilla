@@ -12,7 +12,7 @@
     "tooltip.dotbv.subtab.materials": "Materials",
     "tooltip.dotbv.subtab.wood": "Wood",
     "tooltip.dotbv.subtab.wood_dimensions": "Wood",
-    "tooltip.dotbv.subtab.path": "Path",
+    "tooltip.dotbv.subtab.path": "Naturals",
 
     "block.dotbv.acacia_planks_plate": "Acacia Plate",
     "block.dotbv.acacia_planks_edge": "Acacia Edge",
@@ -108,6 +108,10 @@
     "block.dotbv.oak_lattice": "Oak Lattice",
     "block.dotbv.oak_leaves_edge": "Oak Leaves Edge",
     "block.dotbv.oak_leaves_plate": "Oak Leaves Plate",
+    "block.dotbv.azalea_leaves_plate": "Azalea Leaves Plate",
+    "block.dotbv.azalea_leaves_edge": "Azalea Leaves Edge",
+    "block.dotbv.flowering_azalea_leaves_plate": "Flowering Azalea Leaves Plate",
+    "block.dotbv.flowering_azalea_leaves_edge": "Flowering Azalea Leaves Edge",
 
     "block.dotbv.spruce_planks_plate": "Spruce Plate",
     "block.dotbv.spruce_planks_edge": "Spruce Edge",
@@ -311,6 +315,10 @@
     "block.dotbv.end_stone_bricks_edge": "End Stone Bricks Edge",
     "block.dotbv.purpur_block_plate": "Purpur Block Plate",
     "block.dotbv.purpur_block_edge": "Purpur Block Edge",
+    "block.dotbv.bookshelf_plate": "Bookshelf Plate",
+    "block.dotbv.bookshelf_slab": "Bookshelf Slab",
+    "block.dotbv.chiseled_bookshelf_plate": "Chiseled Bookshelf Plate",
+    "block.dotbv.chiseled_bookshelf_slab": "Chiseled Bookshelf Slab",
 
     "block.dotbv.crimson_nylium_slab": "Crimson Nylium Slab",
     "block.dotbv.warped_nylium_slab": "Warped Nylium Slab",

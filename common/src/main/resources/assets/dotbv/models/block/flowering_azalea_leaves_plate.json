@@ -1,0 +1,9 @@
+{
+    "render_type": "minecraft:cutout",
+    "parent": "dotbv:block/plate_tinted",
+    "textures": {
+        "side": "minecraft:block/flowering_azalea_leaves",
+        "top": "minecraft:block/flowering_azalea_leaves",
+        "frieze": "minecraft:block/flowering_azalea_leaves"
+    }
+}

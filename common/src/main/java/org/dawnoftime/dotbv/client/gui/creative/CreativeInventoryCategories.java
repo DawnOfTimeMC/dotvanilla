@@ -190,6 +190,7 @@ public enum CreativeInventoryCategories {
                         DoTBVBlocksRegistry.INSTANCE.MUD_BRICKS_EDGE.get().asItem(),
                         Blocks.MUD_BRICK_WALL.asItem()
                 ),
+
                 new SubTab("others",
                         Blocks.SANDSTONE.asItem(),
                         Blocks.SANDSTONE_STAIRS.asItem(),
@@ -207,7 +208,6 @@ public enum CreativeInventoryCategories {
                         DoTBVBlocksRegistry.INSTANCE.CUT_SANDSTONE_PLATE.get().asItem(),
                         Blocks.CUT_SANDSTONE_SLAB.asItem(),
                         DoTBVBlocksRegistry.INSTANCE.CUT_SANDSTONE_EDGE.get().asItem(),
-                        Blocks.CHISELED_SANDSTONE.asItem(),
                         // Red Sandstone
                         Blocks.RED_SANDSTONE.asItem(),
                         Blocks.RED_SANDSTONE_STAIRS.asItem(),
@@ -245,8 +245,17 @@ public enum CreativeInventoryCategories {
                         Blocks.DARK_PRISMARINE_STAIRS.asItem(),
                         DoTBVBlocksRegistry.INSTANCE.DARK_PRISMARINE_PLATE.get().asItem(),
                         Blocks.DARK_PRISMARINE_SLAB.asItem(),
-                        DoTBVBlocksRegistry.INSTANCE.DARK_PRISMARINE_EDGE.get().asItem()
+                        DoTBVBlocksRegistry.INSTANCE.DARK_PRISMARINE_EDGE.get().asItem(),
+                        // Bookshelf
+                        Blocks.BOOKSHELF.asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.BOOKSHELF_PLATE.get().asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.BOOKSHELF_SLAB.get().asItem(),
+                        // Chiseled Bookshelf
+                        Blocks.CHISELED_BOOKSHELF.asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.CHISELED_BOOKSHELF_PLATE.get().asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.CHISELED_BOOKSHELF_SLAB.get().asItem()
                 ),
+
                 new SubTab("materials",
                         // Coal
                         Blocks.COAL_BLOCK.asItem(),
@@ -523,6 +532,14 @@ public enum CreativeInventoryCategories {
                         Blocks.BAMBOO_TRAPDOOR.asItem()
                 ),
                 new SubTab("path",
+
+                        // Azalea
+                        Blocks.AZALEA_LEAVES.asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.AZALEA_LEAVES_PLATE.get().asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.AZALEA_LEAVES_EDGE.get().asItem(),
+                        Blocks.FLOWERING_AZALEA_LEAVES.asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.FLOWERING_AZALEA_LEAVES_PLATE.get().asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.FLOWERING_AZALEA_LEAVES_EDGE.get().asItem(),
                         Blocks.GRAVEL.asItem(),
                         DoTBVBlocksRegistry.INSTANCE.GRAVEL_SLAB.get().asItem(),
                         Blocks.SAND.asItem(),
@@ -881,15 +898,6 @@ public enum CreativeInventoryCategories {
                         DoTBVBlocksRegistry.INSTANCE.PURPUR_BLOCK_EDGE.get().asItem()
                 ),
                 new SubTab("wood_dimensions",
-                        // Nylium / Soul
-                        Blocks.CRIMSON_NYLIUM.asItem(),
-                        DoTBVBlocksRegistry.INSTANCE.CRIMSON_NYLIUM_SLAB.get().asItem(),
-                        Blocks.WARPED_NYLIUM.asItem(),
-                        DoTBVBlocksRegistry.INSTANCE.WARPED_NYLIUM_SLAB.get().asItem(),
-                        Blocks.SOUL_SAND.asItem(),
-                        DoTBVBlocksRegistry.INSTANCE.SOUL_SAND_SLAB.get().asItem(),
-                        Blocks.SOUL_SOIL.asItem(),
-                        DoTBVBlocksRegistry.INSTANCE.SOUL_SOIL_SLAB.get().asItem(),
                         // Crimson
                         Blocks.CRIMSON_PLANKS.asItem(),
                         Blocks.CRIMSON_STAIRS.asItem(),
@@ -925,7 +933,16 @@ public enum CreativeInventoryCategories {
                         DoTBVBlocksRegistry.INSTANCE.WARPED_LATTICE.get().asItem(),
                         Blocks.WARPED_DOOR.asItem(),
                         Blocks.WARPED_TRAPDOOR.asItem(),
-                        Blocks.WARPED_WART_BLOCK.asItem()
+                        Blocks.WARPED_WART_BLOCK.asItem(),
+                        // Nylium / Soul
+                        Blocks.CRIMSON_NYLIUM.asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.CRIMSON_NYLIUM_SLAB.get().asItem(),
+                        Blocks.WARPED_NYLIUM.asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.WARPED_NYLIUM_SLAB.get().asItem(),
+                        Blocks.SOUL_SAND.asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.SOUL_SAND_SLAB.get().asItem(),
+                        Blocks.SOUL_SOIL.asItem(),
+                        DoTBVBlocksRegistry.INSTANCE.SOUL_SOIL_SLAB.get().asItem()
                 )
             )
     );

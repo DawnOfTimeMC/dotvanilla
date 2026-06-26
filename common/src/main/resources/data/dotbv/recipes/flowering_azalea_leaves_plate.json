@@ -1,0 +1,17 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "I",
+        "I",
+        "I"
+    ],
+    "key": {
+        "I": {
+            "item": "minecraft:flowering_azalea_leaves"
+        }
+    },
+    "result": {
+        "item": "dotbv:flowering_azalea_leaves_plate",
+        "count": 6
+    }
+}

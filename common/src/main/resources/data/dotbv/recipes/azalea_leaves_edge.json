@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "II"
+    ],
+    "key": {
+        "I": {
+            "item": "minecraft:azalea_leaves"
+        }
+    },
+    "result": {
+        "item": "dotbv:azalea_leaves_edge",
+        "count": 6
+    }
+}

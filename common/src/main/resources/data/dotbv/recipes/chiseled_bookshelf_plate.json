@@ -1,0 +1,6 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": ["I", "I", "I"],
+    "key": { "I": { "item": "minecraft:chiseled_bookshelf" } },
+    "result": { "item": "dotbv:chiseled_bookshelf_plate", "count": 6 }
+}

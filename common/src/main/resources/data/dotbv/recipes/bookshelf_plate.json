@@ -1,0 +1,10 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": ["i", "I", "i"],
+    "key": {
+        "I": { "item": "minecraft:bookshelf" },
+        "i": { "item": "minecraft:oak_planks" }
+    },
+
+    "result": { "item": "dotbv:bookshelf_plate", "count": 6 }
+}

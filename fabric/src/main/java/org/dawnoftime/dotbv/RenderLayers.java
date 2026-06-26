@@ -73,5 +73,10 @@ public class RenderLayers {
         BlockRenderLayerMap.INSTANCE.putBlock(DoTBVBlocksRegistry.INSTANCE.WARPED_PERGOLA.get(), RenderType.cutout());
         BlockRenderLayerMap.INSTANCE.putBlock(DoTBVBlocksRegistry.INSTANCE.WARPED_LATTICE.get(), RenderType.cutout());
         BlockRenderLayerMap.INSTANCE.putBlock(DoTBVBlocksRegistry.INSTANCE.WARPED_SUPPORT_BEAM.get(), RenderType.cutout());
+        // Azalea
+        BlockRenderLayerMap.INSTANCE.putBlock(DoTBVBlocksRegistry.INSTANCE.AZALEA_LEAVES_EDGE.get(), RenderType.cutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(DoTBVBlocksRegistry.INSTANCE.AZALEA_LEAVES_PLATE.get(), RenderType.cutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(DoTBVBlocksRegistry.INSTANCE.FLOWERING_AZALEA_LEAVES_EDGE.get(), RenderType.cutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(DoTBVBlocksRegistry.INSTANCE.FLOWERING_AZALEA_LEAVES_PLATE.get(), RenderType.cutout());
     }
 }

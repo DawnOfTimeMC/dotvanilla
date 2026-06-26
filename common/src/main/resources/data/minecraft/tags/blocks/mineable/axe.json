@@ -113,6 +113,11 @@
         "dotbv:warped_planks_plate",
         "dotbv:warped_support_beam",
         "dotbv:warped_support_slab",
-        "dotbv:warped_wall"
+        "dotbv:warped_wall",
+
+        "dotbv:bookshelf_plate",
+        "dotbv:bookshelf_slab",
+        "dotbv:chiseled_bookshelf_plate",
+        "dotbv:chiseled_bookshelf_slab"
     ]
 }

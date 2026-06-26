@@ -21,7 +21,6 @@ public abstract class DoTBVBlocksRegistry {
     public static Map<TagKey<Block>, Set<Supplier<Block>>> blockTagsMap = new HashMap<>();
 
     // NATURALS - WOOD
-
     // Oak
     public final Supplier<Block> OAK_PLANKS_PLATE = register("oak_planks_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.OAK_PLANKS)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
     public final Supplier<Block> OAK_PLANKS_EDGE = register("oak_planks_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.OAK_PLANKS)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
@@ -148,8 +147,13 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> WARPED_PERGOLA = register("warped_pergola", () -> new PergolaBlock(Block.Properties.copy(Blocks.WARPED_PLANKS)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
     public final Supplier<Block> WARPED_LATTICE = register("warped_lattice", () -> new LatticeBlock(Block.Properties.copy(Blocks.WARPED_PLANKS).noOcclusion()).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
 
-    // NATURALS - GRAVEL & SAND
+    // Azalea
+    public final Supplier<Block> AZALEA_LEAVES_PLATE = register("azalea_leaves_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.AZALEA_LEAVES)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
+    public final Supplier<Block> AZALEA_LEAVES_EDGE = register("azalea_leaves_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.AZALEA_LEAVES)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
+    public final Supplier<Block> FLOWERING_AZALEA_LEAVES_PLATE = register("flowering_azalea_leaves_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.FLOWERING_AZALEA_LEAVES)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
+    public final Supplier<Block> FLOWERING_AZALEA_LEAVES_EDGE = register("flowering_azalea_leaves_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.FLOWERING_AZALEA_LEAVES)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
 
+    // NATURALS - GRAVEL & SAND
     public final Supplier<Block> GRAVEL_SLAB = register("gravel_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.SAND).mapColor(MapColor.STONE).strength(1.2F).sound(SoundType.GRAVEL)), BlockTags.MINEABLE_WITH_SHOVEL);
     public final Supplier<Block> SAND_SLAB = register("sand_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.SAND).mapColor(MapColor.STONE).strength(1.2F).sound(SoundType.SAND)), BlockTags.MINEABLE_WITH_SHOVEL);
     public final Supplier<Block> GRASS_BLOCK_SLAB = register("grass_block_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.GRASS_BLOCK)), BlockTags.MINEABLE_WITH_SHOVEL);
@@ -165,14 +169,12 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> MOSS_BLOCK_SLAB = register("moss_block_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.MOSS_BLOCK)), BlockTags.MINEABLE_WITH_SHOVEL);
 
     // BUILDING - COBBLESTONE
-
     public final Supplier<Block> COBBLESTONE_PLATE = register("cobblestone_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.COBBLESTONE)));
     public final Supplier<Block> COBBLESTONE_EDGE = register("cobblestone_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.COBBLESTONE)));
     public final Supplier<Block> MOSSY_COBBLESTONE_PLATE = register("mossy_cobblestone_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.MOSSY_COBBLESTONE)));
     public final Supplier<Block> MOSSY_COBBLESTONE_EDGE = register("mossy_cobblestone_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.MOSSY_COBBLESTONE)));
 
     // BUILDING - STONE
-
     public final Supplier<Block> STONE_PLATE = register("stone_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.STONE)));
     public final Supplier<Block> STONE_EDGE = register("stone_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.STONE)));
     public final Supplier<Block> SMOOTH_STONE_PLATE = register("smooth_stone_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.SMOOTH_STONE)));
@@ -189,7 +191,6 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> MOSSY_STONE_BRICKS_EDGE = register("mossy_stone_bricks_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.MOSSY_STONE_BRICKS)));
 
     // BUILDING - GRANITE / DIORITE / ANDESITE
-
     public final Supplier<Block> GRANITE_PLATE = register("granite_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.GRANITE)));
     public final Supplier<Block> GRANITE_EDGE = register("granite_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.GRANITE)));
     public final Supplier<Block> POLISHED_GRANITE_PLATE = register("polished_granite_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.POLISHED_GRANITE)));
@@ -204,7 +205,6 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> POLISHED_ANDESITE_EDGE = register("polished_andesite_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.POLISHED_ANDESITE)));
 
     // BUILDING - DEEPSLATE
-
     public final Supplier<Block> DEEPSLATE_STAIRS = register("deepslate_stairs", () -> new CustomStairBlock(Blocks.DEEPSLATE.defaultBlockState(), Block.Properties.copy(Blocks.DEEPSLATE)));
     public final Supplier<Block> DEEPSLATE_SLAB = register("deepslate_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.DEEPSLATE)));
     public final Supplier<Block> DEEPSLATE_PLATE = register("deepslate_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.DEEPSLATE)));
@@ -227,7 +227,6 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> CRACKED_DEEPSLATE_TILES_EDGE = register("cracked_deepslate_tiles_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.CRACKED_DEEPSLATE_TILES)));
 
     // BUILDING - BRICKS / MUD
-
     public final Supplier<Block> BRICKS_PLATE = register("bricks_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.BRICKS)));
     public final Supplier<Block> BRICKS_EDGE = register("bricks_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.BRICKS)));
     public final Supplier<Block> PACKED_MUD_STAIRS = register("packed_mud_stairs", () -> new CustomStairBlock(Blocks.PACKED_MUD.defaultBlockState(), Block.Properties.copy(Blocks.PACKED_MUD)));
@@ -238,7 +237,6 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> MUD_BRICKS_EDGE = register("mud_bricks_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.MUD_BRICKS)));
 
     // BUILDING - SANDSTONE
-
     public final Supplier<Block> SANDSTONE_PLATE = register("sandstone_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.SANDSTONE)));
     public final Supplier<Block> SANDSTONE_EDGE = register("sandstone_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.SANDSTONE)));
 
@@ -257,7 +255,6 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> CUT_RED_SANDSTONE_EDGE = register("cut_red_sandstone_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.CUT_RED_SANDSTONE)));
 
     // DIMENSIONS - NETHER
-
     public final Supplier<Block> NETHERRACK_STAIRS = register("netherrack_stairs", () -> new CustomStairBlock(Blocks.NETHERRACK.defaultBlockState(), Block.Properties.copy(Blocks.NETHERRACK)));
     public final Supplier<Block> NETHERRACK_SLAB = register("netherrack_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.NETHERRACK)));
     public final Supplier<Block> NETHERRACK_PLATE = register("netherrack_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.NETHERRACK)));
@@ -272,7 +269,6 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> RED_NETHER_BRICKS_EDGE = register("red_nether_bricks_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.RED_NETHER_BRICKS)));
 
     // BUILDING - PRISMARINE
-
     public final Supplier<Block> PRISMARINE_PLATE = register("prismarine_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.PRISMARINE)));
     public final Supplier<Block> PRISMARINE_EDGE = register("prismarine_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.PRISMARINE)));
     public final Supplier<Block> PRISMARINE_BRICKS_PLATE = register("prismarine_bricks_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.PRISMARINE_BRICKS)));
@@ -281,7 +277,6 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> DARK_PRISMARINE_EDGE = register("dark_prismarine_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.DARK_PRISMARINE)));
 
     // MATERIALS - MINERAL BLOCKS
-
     public final Supplier<Block> COAL_BLOCK_STAIRS = register("coal_block_stairs", () -> new CustomStairBlock(Blocks.COAL_BLOCK.defaultBlockState(), Block.Properties.copy(Blocks.COAL_BLOCK)));
     public final Supplier<Block> COAL_BLOCK_SLAB = register("coal_block_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.COAL_BLOCK)));
     public final Supplier<Block> COAL_BLOCK_PLATE = register("coal_block_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.COAL_BLOCK)));
@@ -308,14 +303,12 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> NETHERITE_BLOCK_EDGE = register("netherite_block_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.NETHERITE_BLOCK)));
 
     // MATERIALS - AMETHYST
-
     public final Supplier<Block> AMETHYST_BLOCK_STAIRS = register("amethyst_block_stairs", () -> new CustomStairBlock(Blocks.AMETHYST_BLOCK.defaultBlockState(), Block.Properties.copy(Blocks.AMETHYST_BLOCK)));
     public final Supplier<Block> AMETHYST_BLOCK_SLAB = register("amethyst_block_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.AMETHYST_BLOCK)));
     public final Supplier<Block> AMETHYST_BLOCK_PLATE = register("amethyst_block_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.AMETHYST_BLOCK)));
     public final Supplier<Block> AMETHYST_BLOCK_EDGE = register("amethyst_block_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.AMETHYST_BLOCK)));
 
     // MATERIALS - QUARTZ
-
     public final Supplier<Block> QUARTZ_BLOCK_PLATE = register("quartz_block_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.QUARTZ_BLOCK)));
     public final Supplier<Block> QUARTZ_BLOCK_EDGE = register("quartz_block_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.QUARTZ_BLOCK)));
     public final Supplier<Block> QUARTZ_BRICKS_STAIRS = register("quartz_bricks_stairs", () -> new CustomStairBlock(Blocks.QUARTZ_BRICKS.defaultBlockState(), Block.Properties.copy(Blocks.QUARTZ_BRICKS)));
@@ -327,7 +320,6 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> SMOOTH_QUARTZ_EDGE = register("smooth_quartz_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.SMOOTH_QUARTZ)));
 
     // MATERIALS - COPPER (WAXED)
-
     public final Supplier<Block> WAXED_CUT_COPPER_PLATE = register("waxed_cut_copper_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.WAXED_CUT_COPPER)));
     public final Supplier<Block> WAXED_CUT_COPPER_EDGE = register("waxed_cut_copper_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.WAXED_CUT_COPPER)));
     public final Supplier<Block> WAXED_EXPOSED_CUT_COPPER_PLATE = register("waxed_exposed_cut_copper_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.WAXED_EXPOSED_CUT_COPPER)));
@@ -354,7 +346,6 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> WAXED_OXIDIZED_COPPER_EDGE = register("waxed_oxidized_copper_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.WAXED_OXIDIZED_COPPER)));
 
     // BUILDING - CALCITE / TUFF / DRIPSTONE
-
     public final Supplier<Block> CALCITE_STAIRS = register("calcite_stairs", () -> new CustomStairBlock(Blocks.CALCITE.defaultBlockState(), Block.Properties.copy(Blocks.CALCITE)));
     public final Supplier<Block> CALCITE_SLAB = register("calcite_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.CALCITE)));
     public final Supplier<Block> CALCITE_PLATE = register("calcite_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.CALCITE)));
@@ -369,14 +360,12 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> DRIPSTONE_BLOCK_EDGE = register("dripstone_block_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.DRIPSTONE_BLOCK)));
 
     // DIMENSIONS - NYLIUM / SOUL
-
     public final Supplier<Block> CRIMSON_NYLIUM_SLAB = register("crimson_nylium_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.CRIMSON_NYLIUM)));
     public final Supplier<Block> WARPED_NYLIUM_SLAB = register("warped_nylium_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.WARPED_NYLIUM)));
     public final Supplier<Block> SOUL_SAND_SLAB = register("soul_sand_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.SOUL_SAND)), BlockTags.MINEABLE_WITH_SHOVEL);
     public final Supplier<Block> SOUL_SOIL_SLAB = register("soul_soil_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.SOUL_SOIL)), BlockTags.MINEABLE_WITH_SHOVEL);
 
     // NATURALS - ICE
-
     public final Supplier<Block> ICE_STAIRS = register("ice_stairs", () -> new CustomStairBlock(Blocks.ICE.defaultBlockState(), Block.Properties.copy(Blocks.ICE)));
     public final Supplier<Block> ICE_SLAB = register("ice_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.ICE)));
     public final Supplier<Block> ICE_PLATE = register("ice_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.ICE)));
@@ -391,46 +380,46 @@ public abstract class DoTBVBlocksRegistry {
     public final Supplier<Block> BLUE_ICE_EDGE = register("blue_ice_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.BLUE_ICE)));
 
     // DIMENSIONS - SMOOTH BASALT
-
     public final Supplier<Block> SMOOTH_BASALT_STAIRS = register("smooth_basalt_stairs", () -> new CustomStairBlock(Blocks.SMOOTH_BASALT.defaultBlockState(), Block.Properties.copy(Blocks.SMOOTH_BASALT)));
     public final Supplier<Block> SMOOTH_BASALT_SLAB = register("smooth_basalt_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.SMOOTH_BASALT)));
     public final Supplier<Block> SMOOTH_BASALT_PLATE = register("smooth_basalt_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.SMOOTH_BASALT)));
     public final Supplier<Block> SMOOTH_BASALT_EDGE = register("smooth_basalt_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.SMOOTH_BASALT)));
 
     // DIMENSIONS - BLACKSTONE
-
     public final Supplier<Block> BLACKSTONE_PLATE = register("blackstone_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.BLACKSTONE)));
     public final Supplier<Block> BLACKSTONE_EDGE = register("blackstone_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.BLACKSTONE)));
 
     // DIMENSIONS - POLISHED BLACKSTONE
-
     public final Supplier<Block> POLISHED_BLACKSTONE_PLATE = register("polished_blackstone_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.POLISHED_BLACKSTONE)));
     public final Supplier<Block> POLISHED_BLACKSTONE_EDGE = register("polished_blackstone_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.POLISHED_BLACKSTONE)));
 
     // DIMENSIONS - POLISHED BLACKSTONE BRICKS
-
     public final Supplier<Block> POLISHED_BLACKSTONE_BRICKS_PLATE = register("polished_blackstone_bricks_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.POLISHED_BLACKSTONE_BRICKS)));
     public final Supplier<Block> POLISHED_BLACKSTONE_BRICKS_EDGE = register("polished_blackstone_bricks_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.POLISHED_BLACKSTONE_BRICKS)));
 
     // DIMENSIONS - END STONE
-
     public final Supplier<Block> END_STONE_STAIRS = register("end_stone_stairs", () -> new CustomStairBlock(Blocks.END_STONE.defaultBlockState(), Block.Properties.copy(Blocks.END_STONE)));
     public final Supplier<Block> END_STONE_SLAB = register("end_stone_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.END_STONE)));
     public final Supplier<Block> END_STONE_PLATE = register("end_stone_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.END_STONE)));
     public final Supplier<Block> END_STONE_EDGE = register("end_stone_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.END_STONE)));
 
     // DIMENSIONS - END STONE BRICKS
-
     public final Supplier<Block> END_STONE_BRICKS_PLATE = register("end_stone_bricks_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.END_STONE_BRICKS)));
     public final Supplier<Block> END_STONE_BRICKS_EDGE = register("end_stone_bricks_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.END_STONE_BRICKS)));
 
     // DIMENSIONS - PURPUR BLOCK
-
     public final Supplier<Block> PURPUR_BLOCK_PLATE = register("purpur_block_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.PURPUR_BLOCK)));
     public final Supplier<Block> PURPUR_BLOCK_EDGE = register("purpur_block_edge", () -> new EdgeBlock(Block.Properties.copy(Blocks.PURPUR_BLOCK)));
 
-    // COLORED - TERRACOTTA
 
+
+    // NATURALS - BOOKSHELF
+    public final Supplier<Block> BOOKSHELF_PLATE = register("bookshelf_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.BOOKSHELF)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
+    public final Supplier<Block> BOOKSHELF_SLAB = register("bookshelf_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.BOOKSHELF)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
+    public final Supplier<Block> CHISELED_BOOKSHELF_PLATE = register("chiseled_bookshelf_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.CHISELED_BOOKSHELF)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
+    public final Supplier<Block> CHISELED_BOOKSHELF_SLAB = register("chiseled_bookshelf_slab", () -> new SlabBlockDoT(Block.Properties.copy(Blocks.CHISELED_BOOKSHELF)).setBurnable(), BlockTags.MINEABLE_WITH_AXE);
+
+    // COLORED - TERRACOTTA
     // Plain
     public final Supplier<Block> TERRACOTTA_STAIRS = register("terracotta_stairs", () -> new CustomStairBlock(Blocks.TERRACOTTA.defaultBlockState(), Block.Properties.copy(Blocks.TERRACOTTA)));
     public final Supplier<Block> TERRACOTTA_PLATE = register("terracotta_plate", () -> new PlateBlock(Block.Properties.copy(Blocks.STONE)));
